@@ -6,7 +6,7 @@
 ## 🧭 Ingeniería de Cero Error & Lucha contra el *Path Dependency*
 Este repositorio centraliza mis **laboratorios interactivos sin dependencias externas** y mis **ensayos técnicos** (*Prototipos heterodoxos* en Substack). Cada herramienta cuestiona convenciones históricas arbitrarias —desde los signos eléctricos de Franklin y el calendario gregoriano hasta el lado del volante, la afinación musical o la ortografía— y propone un prototipo funcional diseñado desde primeros principios.
 
-* **Publicación Editorial (Substack):** [Prototipos heterodoxos (`https://substack.com`)](https://substack.com)
+* **Publicación Editorial (Substack):** [Prototipos heterodoxos (`https://substack.com`)][https://substack.com/@msrcomt](url)
 
 ---
 
@@ -20,7 +20,7 @@ Este repositorio centraliza mis **laboratorios interactivos sin dependencias ext
 | **04** | **CASCO** *(Cervizón v4.0)* | [kautrs.github.io/casco](https://github.io) | • [Por qué dejamos de proteger la nuca](https://substack.com) | 🟢 Completo |
 | **05** | **NASH** *(Termodinámica Social)* | [kautrs.github.io/nash](https://github.com) | • [La autopsia de la URSS](https://substack.com) | 🟢 Completo |
 | **06** | **TAU (`P-360`)** *(Geometría 360 Caras)* | [https://github.com](https://github.com) *(En desarrollo)* | • [El círculo perfecto no existe](https://substack.com) | 🟡 Ensayo listo / App en curso |
-| **07** | **MAGNETO 1:1** *(WMM2025 + Kvant-Rekt)* | [kautrs.github.io/magneto](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
+| **07** | **MAGNETO 1:1** *(WMM2025 + Kvant-Rekt)* | [kautrs.github.io/magneto][kautrs.github.io/magneto/](kautrs.github.io/magneto/) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **08** | **SOLAR** *(Radar Tri-Marco UNEX-360)* | [kautrs.github.io/solar](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **09** | **PLANCK** *(Naturalizado e⁰ · Solver 7D)* | [kautrs.github.io/Planck-naturalizado](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **10** | **TET-19** *(Sintetizador Isomórfico)* | [kautrs.github.io/TET](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
