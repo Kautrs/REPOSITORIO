@@ -26,7 +26,7 @@ Este repositorio centraliza mis **laboratorios interactivos sin dependencias ext
 | **10** | **TET-19** *(Sintetizador Isomórfico)* | [kautrs.github.io/TET](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **11** | **FONETIKA** *(Ortografía de Cero Error)* | [kautrs.github.io/FONETIKA](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **12** | **TECLADO TEA** *(Ergonomía Español)* | [kautrs.github.io/Teclado-TEA](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
-| **13** | **RADIO** *(Machtatum & Vexilología)* | [kautrs.github.io/RUMPTKGEST-RADIO](https://github.io) | *Archivo de Worldbuilding (1890–1929)* | 🟣 Canon abierto |
+| **13** | **RADIO** *(Machtatum & Vexilología)* | [https://kautrs.github.io/RUMPTKGEST-RADIO/](https://kautrs.github.io/RUMPTKGEST-RADIO/) | *Archivo de Worldbuilding (1890–1929)* | 🟣 Canon abierto |
 
 ---
 
