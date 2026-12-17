@@ -19,8 +19,7 @@ Este repositorio centraliza mis **laboratorios interactivos sin dependencias ext
 | **03** | **AUTOS** *(Vialidad RHD & Gota 2+1)* | [kautrs.github.io/autos](https://kautrs.github.io/autos) | • [La inercia cuesta vidas: volante a la derecha](https://substack.com) | 🟢 Completo |
 | **04** | **CASCO** *(Cervizón v4.0)* | [kautrs.github.io/casco](https://kautrs.github.io/casco) | • [Por qué dejamos de proteger la nuca](https://substack.com) | 🟢 Completo |
 | **05** | **NASH** *(Termodinámica Social)* | [kautrs.github.io/nash/](https://kautrs.github.io/nash/) | • [La autopsia de la URSS](https://substack.com) | 🟢 Completo |
-| **06** | **TAU (`P-360`)** *(Geometría 360 Caras)* | [https://github.com/Kautrs/TAU](https://github.com/Kautrs/TAU) *(En desarrollo)* | • [El círculo perfecto no existe](https://msrcomt.substack.com/p/el-circulo-perfecto-no-existe-y-renunciar)
-) | 🟡 Ensayo listo / App en curso |
+| **06** | **TAU (`P-360`)** *(Geometría 360 Caras)* | [https://github.com/Kautrs/TAU](https://github.com/Kautrs/TAU) *(En desarrollo)* | • [El círculo perfecto no existe](https://msrcomt.substack.com/p/el-circulo-perfecto-no-existe-y-renunciar) | 🟡 Ensayo listo / App en curso |
 | **07** | **MAGNETO 1:1** *(WMM2025 + Kvant-Rekt)* | [kautrs.github.io/magneto/](https://kautrs.github.io/magneto/)| *Próxima entrega en Substack* | 🔵 App en vivo |
 | **08** | **SOLAR** *(Radar Tri-Marco UNEX-360)* | [kautrs.github.io/solar/](https://kautrs.github.io/solar/) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **09** | **PLANCK** *(Naturalizado e⁰ · Solver 7D)* | [kautrs.github.io/Planck-naturalizado](https://kautrs.github.io/Planck-naturalizado) | *Próxima entrega en Substack* | 🔵 App en vivo |
