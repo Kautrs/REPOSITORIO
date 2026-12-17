@@ -21,7 +21,7 @@ Este repositorio centraliza mis **laboratorios interactivos sin dependencias ext
 | **05** | **NASH** *(Termodinámica Social)* | [kautrs.github.io/nash](https://github.com) | • [La autopsia de la URSS](https://substack.com) | 🟢 Completo |
 | **06** | **TAU (`P-360`)** *(Geometría 360 Caras)* | [https://github.com](https://github.com) *(En desarrollo)* | • [El círculo perfecto no existe](https://substack.com) | 🟡 Ensayo listo / App en curso |
 | **07** | **MAGNETO 1:1** *(WMM2025 + Kvant-Rekt)* | [kautrs.github.io/magneto/](kautrs.github.io/magneto/)| *Próxima entrega en Substack* | 🔵 App en vivo |
-| **08** | **SOLAR** *(Radar Tri-Marco UNEX-360)* | [kautrs.github.io/solar](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
+| **08** | **SOLAR** *(Radar Tri-Marco UNEX-360)* | [kautrs.github.io/solar/](kautrs.github.io/solar/) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **09** | **PLANCK** *(Naturalizado e⁰ · Solver 7D)* | [kautrs.github.io/Planck-naturalizado](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **10** | **TET-19** *(Sintetizador Isomórfico)* | [kautrs.github.io/TET](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
 | **11** | **FONETIKA** *(Ortografía de Cero Error)* | [kautrs.github.io/FONETIKA](https://github.io) | *Próxima entrega en Substack* | 🔵 App en vivo |
