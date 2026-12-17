@@ -6,7 +6,7 @@
 ## 🧭 Ingeniería de Cero Error & Lucha contra el *Path Dependency*
 Este repositorio centraliza mis **laboratorios interactivos sin dependencias externas** y mis **ensayos técnicos** (*Prototipos heterodoxos* en Substack). Cada herramienta cuestiona convenciones históricas arbitrarias —desde los signos eléctricos de Franklin y el calendario gregoriano hasta el lado del volante, la afinación musical o la ortografía— y propone un prototipo funcional diseñado desde primeros principios.
 
-* **Publicación Editorial (Substack):** [Prototipos heterodoxos (https://substack.com/@msrcomt)]
+* **Publicación Editorial (Substack):** [Prototipos heterodoxos](https://substack.com/@msrcomt)
 
 ---
 
